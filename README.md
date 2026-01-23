@@ -1,5 +1,8 @@
 # GTA6_clone 🚗🌆
 
+<img width="1748" height="952" alt="Screenshot 2026-01-18 205746" src="https://github.com/user-attachments/assets/f723d924-f2c8-416e-adc0-238668679e82" />
+
+
 A visually immersive **frontend clone inspired by GTA 6** aesthetics.  
 This project recreates the **cinematic feel, motion, and atmosphere** of GTA 6 using modern web technologies like **React.js, GSAP, Three.js, and Tailwind CSS**.
 
