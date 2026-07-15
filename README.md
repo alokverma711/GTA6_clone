@@ -27,7 +27,7 @@ The project is designed to explore **advanced frontend techniques** by combining
 
 ### ⚛️ Frontend
 - **React.js** – Component-based UI development
-- **JavaScript (ES6+)**
+- **JavaScript **
 
 ### 🎞️ Animations
 - **GSAP (GreenSock Animation Platform)**
@@ -50,14 +50,14 @@ The project is designed to explore **advanced frontend techniques** by combining
 
 ```bash
 GTA6_clone/
-├── public/            # Static assets (images, icons, etc.)
-├── src/               # Application source code
-│   ├── components/    # Reusable React components
-│   ├── styles/        # Tailwind & custom styles
-│   ├── App.jsx        # Main App component
-│   └── main.jsx       # Application entry point
-├── index.html         # HTML template
-├── vite.config.js     # Vite configuration
-├── eslint.config.js   # ESLint rules
-├── package.json       # Dependencies & scripts
+├── public/            
+├── src/               
+│   ├── components/    
+│   ├── styles/        
+│   ├── App.jsx        
+│   └── main.jsx      
+├── index.html        
+├── vite.config.js     
+├── eslint.config.js   
+├── package.json       
 └── README.md
